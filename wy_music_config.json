@@ -1,0 +1,41 @@
+{
+  "type": "COMBINED",
+  "apiUrl": "https://api.yaohud.cn/api/music/wy",
+  "searchApiUrl": null,
+  "parseApiUrl": null,
+  "fieldMap": {
+    "artist": "singer",
+    "songName": "name",
+    "album": "album",
+    "audioUrl": "musicurl",
+    "lyricUrl": "lrc",
+    "cover": "picture",
+    "detailLink": "detail_link"
+  },
+  "searchFieldMap": {
+    "artist": "songname",
+    "songName": "name",
+    "album": "album",
+    "audioUrl": "url",
+    "lyricUrl": "lrc",
+    "cover": "picture"
+  },
+  "parseFieldMap": null,
+  "requestParams": {
+    "keyword": "msg",
+    "index": "n"
+  },
+  "searchRequestParams": null,
+  "parseRequestParams": null,
+  "dataPath": "data.songs",
+  "searchDataPath": "data",
+  "extraRequestParams": {
+    "key": "PzFxoJvFWNdZ4TvzHG7"
+  },
+  "extraSearchRequestParams": {
+    "key": "PzFxoJvFWNdZ4TvzHG7"
+  },
+  "extraParseRequestParams": null,
+  "version": 1,
+  "remark": "网易云音乐API配置"
+}

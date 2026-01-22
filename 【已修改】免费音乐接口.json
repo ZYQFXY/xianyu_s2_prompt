@@ -1,0 +1,28 @@
+{
+  "type": "COMBINED",
+  "apiUrl": "https://api.yaohud.cn/api/music/migu",
+  "searchApiUrl": null,
+  "parseApiUrl": null,
+  "fieldMap": {
+    "artist": "singer",
+    "songName": "title",
+    "audioUrl": "music_url",
+    "lyricUrl": "lrc_url"
+  },
+  "searchFieldMap": null,
+  "parseFieldMap": null,
+  "requestParams": {
+    "keyword": "msg",
+    "index": "n"
+  },
+  "searchRequestParams": null,
+  "parseRequestParams": null,
+  "dataPath": null,
+  "extraRequestParams": {
+    "key": "PzFxoJvFWNdZ4TvzHG7"
+  },
+  "extraSearchRequestParams": null,
+  "extraParseRequestParams": null,
+  "version": 1,
+  "remark": ""
+}
